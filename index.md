@@ -22,7 +22,7 @@ intro:
 
 
 feature_row:
-  - image_path: ./assets/images/placeholder_image.png
+  - image_path: ./assets/images/photo_home/Fracture_website.png
     image_caption: "Worldview Image of Sea Ice deformation"
     title: "Research"
     excerpt: "What three field do we want, typically the main focus of the webpage (research fieldwork people new ? )"
