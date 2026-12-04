@@ -22,55 +22,37 @@ intro:
 
 
 feature_row:
-  - image_path: ./assets/images/photo_home/Fracture_website.png
-    image_caption: "Worldview Image of Sea Ice deformation"
-    title: "Research"
-    excerpt: "What three field do we want, typically the main focus of the webpage (research fieldwork people new ? )"
-    url: ./research
-    btn_label: "Read More"
-    btn_class: "btn--inverse"
+  - image_path: ./assets/images/photo_home/Research_home.png
+    # image_caption: "Worldview Image of Sea Ice deformation"
+    # title: ""
+    # actions:
+    #   - label: 'Research'
+    #     url: /research/
+    # excerpt: " <p align>[Research](/research/){: .btn .btn--inverse .btn--x-large} {: .text-center}
+    #   "
+    excerpt: '# [Research](/research/)'
+    # url: ./research
+    # btn_label: "Research"
+    # btn_class: "btn--inverse btn--x-large"
+
 
     
   - image_path: ./assets/images/photo_home/boue.JPG
     image_caption: ""
-    title: "Fieldwork"
-    excerpt: ""
-    url: ./fieldwork
-    btn_label: "Read More"
-    btn_class: "btn--inverse"
+    # title: "Fieldwork"
+    excerpt: '# [Fieldwork](/fieldwork/)'
+    # url: ./fieldwork
+    # btn_label: "Fieldwork"
+    # btn_class: "btn--inverse btn--x-large"
     
   - image_path: ./assets/images/placeholder_image.png
-    title: "People"
-    excerpt: ""
-    url: ./people
-    btn_label: "Read More"
-    btn_class: "btn--inverse"
-    
-    
-#feature_row2:
-#  # - image_path: ./assets/images/unsplash-gallery-image-2-th.jpg
-#     alt: "placeholder image 2"
-#     title: "Placeholder Image Left Aligned"
-#     excerpt: 'This is some sample content that goes here with **Markdown** formatting. Left aligned with `type="left"`'
-#     url: "#test-link"
-#     btn_label: "Read More"
-#     btn_class: "btn--primary"
-# #feature_row3:
-#  # - image_path: /assets/images/unsplash-gallery-image-2-th.jpg
-#     alt: "placeholder image 2"
-#     title: "Placeholder Image Right Aligned"
-#     excerpt: 'This is some sample content that goes here with **Markdown** formatting. Right aligned with `type="right"`'
-#     url: "#test-link"
-#     btn_label: "Read More"
-#     btn_class: "btn--primary"
-# feature_row4:
- # - image_path: /assets/images/unsplash-gallery-image-2-th.jpg
-    # alt: "placeholder image 2"
-    # title: "Placeholder Image Center Aligned"
-    # excerpt: 'This is some sample content that goes here with **Markdown** formatting. Centered with `type="center"`'
-    # url: "#test-link"
-    # btn_label: "Read More"
-    # btn_class: "btn--primary"
+    image_caption: 'group picture'
+    # title: "People"
+    excerpt: "# [People](/people/)"
+    # url: ./people
+    # btn_label: "People"
+    # btn_class: 'btn--inverse btn--x-large'    
+
     
 ---
 <p align='center'>
@@ -79,5 +61,5 @@ McGill Sea Ice is a research group in the Department of Atmospheric and Oceanic 
 
 
 
-{% include feature_row %}
+{% include feature_row%}
 
