@@ -77,6 +77,18 @@ Hugo:
     **Contact**: hugo.rochon@mail.mcgill.ca
     '
 
+# Dylan:
+#   - image_path: ./assets/images/people_picture/dylan_pfp.jpg
+#   - title: " Dylan Lacombe Burgoyne, MSc"
+#     excerpt: '
+#     **Background**:  Bachelor's degree in physics engineering at Polytechnique Montreal <br>
+#     **Research**: Sea ice movement in the Bering Sea and its affect on local communities.
+#     '
+#   - title: "   "
+#     excerpt: '
+#     **Hobbies**: Outdoors, ultimate frisbee, boardgames and reading. <br> 
+#     **Contact**: dyl.lac.burgoyne@gmail.com
+#     '
 
 Eloise:
   - image_path: ./assets/images/people_picture/bio-photo.jpg
@@ -144,9 +156,7 @@ Adele:
     '
 
 ---
-<p align='center'>
-From looking at other group's websites, I noticed ours doesn't have a opportunities or how to join; maybe it could be here. E.g. "We are (or are not) actively seeking new *insert position*. If you would like to pursue MSc., PhD., or enquire about other research opportunities, feel free to email Bruno Tremblay "
-</p>
+# Current Members
 
 {% include feature_row id="Bruno" %}
 
@@ -157,6 +167,8 @@ From looking at other group's websites, I noticed ours doesn't have a opportunit
 {% include feature_row id="Felix" %}
 
 {% include feature_row id="Hugo" %}
+
+{% include feature_row id="Dylan" %}
 
 {% include feature_row id="Damien" %}
 
