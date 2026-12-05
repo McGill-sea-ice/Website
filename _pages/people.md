@@ -77,18 +77,18 @@ Hugo:
     **Contact**: hugo.rochon@mail.mcgill.ca
     '
 
-# Dylan:
-#   - image_path: ./assets/images/people_picture/dylan_pfp.jpg
-#   - title: " Dylan Lacombe Burgoyne, MSc"
-#     excerpt: '
-#     **Background**:  Bachelor's degree in physics engineering at Polytechnique Montreal <br>
-#     **Research**: Sea ice movement in the Bering Sea and its affect on local communities.
-#     '
-#   - title: "   "
-#     excerpt: '
-#     **Hobbies**: Outdoors, ultimate frisbee, boardgames and reading. <br> 
-#     **Contact**: dyl.lac.burgoyne@gmail.com
-#     '
+Dylan:
+  - image_path: ./assets/images/people_picture/dylan_pfp.jpg
+  - title: " Dylan Lacombe Burgoyne, MSc"
+    excerpt: "
+    **Background**:  Bachelor's degree in physics engineering at Polytechnique Montréal <br>
+    **Research**: Sea ice movement in the Bering Sea and its affect on local communities.
+    "
+  - title: "   "
+    excerpt: '
+    **Hobbies**: Outdoors, ultimate frisbee, boardgames and reading. <br> 
+    **Contact**: dyl.lac.burgoyne@gmail.com
+    '
 
 Eloise:
   - image_path: ./assets/images/people_picture/bio-photo.jpg
