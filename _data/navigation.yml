@@ -28,13 +28,17 @@ fieldwork_nav:
   - title: "Fieldwork"
     url: /fieldwork/
     children:
-      - title: "Buoy"
-        url: /fieldwork/buoy/
-      - title: "SliceOP"
-        url: /fieldwork/sliceop/
       - title: "Fieldwork Gallery"
         url: /fieldwork/gallery/
+
         description: 'Some pictures taken in the field'
+      - title: "SliceOP"
+        url: https://web.meteo.mcgill.ca/tremblay/
+
+      - title: "Buoy Assembly, and Deployement Documentation"
+        url: /fieldwork/buoy/
+
+
 
 people_nav:
   - title: 'People'
