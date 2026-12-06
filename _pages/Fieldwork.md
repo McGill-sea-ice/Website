@@ -5,6 +5,8 @@ permalink: /fieldwork/
 
 classes: wide 
 
+toc: True
+
 sidebar:
   nav: "fieldwork_nav"
 
@@ -17,30 +19,8 @@ header:
   excerpt: ""
 
 ---
+# Fieldwork
 
-**I am unsure how we want to make this.**
+## Buoys
 
-We could do:
-
-```bash
-Fieldwork # General Descritpion of how fieldwork plays into this group (buoy,sliceop,summer schools)
-   |--> Data # Link to the data website
-   |--> Gallery # All the pictures we like
-```
-So this page describing of **all** Fieldwork, one fake page that redirects to the data website, and one photo gallery.
-
-
-We could also do more seperated descriptions; 
-
-```bash
-Fieldwork # Brief Descritpion of how fieldwork plays into this group
-   |--> buoy # description of the buoy program
-   |--> sliceop # description of the sliceop program
-   |--> Gallery # All the pictures we like
-   |--> Data # Link to the data website
-```
-so a brief overview here and then one pages per topic.
-
-To see the other website, here is a [link](https://web.meteo.mcgill.ca/tremblay/)
-
-In all cases, we can take inspiration from other groups for the structure and from other pages of this website for the aesthetics. 
+## SliceOP

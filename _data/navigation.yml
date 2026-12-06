@@ -32,7 +32,7 @@ fieldwork_nav:
         url: /fieldwork/gallery/
 
         description: 'Some pictures taken in the field'
-      - title: "SliceOP"
+      - title: "Buoy Data"
         url: https://web.meteo.mcgill.ca/tremblay/
 
       - title: "Buoy Assembly, and Deployement Documentation"
