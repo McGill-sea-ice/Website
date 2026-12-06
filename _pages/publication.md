@@ -6,6 +6,10 @@ permalink: /publications/
 
 # Publications (2022–2026) 
 *Last updated 2026-10-30*
+{: .text-center}
+{: .notice--warning} 
+
+
 ## Peer-reviewed journal articles
 
 - Planat, N., Dufour, C. O., Lique, C., Rieck, J. K., Talandier, C., & Tremblay, L. B. (2026). Characteristics of ocean mesoscale eddies in the Canadian Basin from a high-resolution pan-Arctic model. *Ocean Science, 22*, 653–678. [https://doi.org/10.5194/os-22-653-2026](https://doi.org/10.4519/os-22-653-2026])
