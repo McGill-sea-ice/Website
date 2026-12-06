@@ -18,11 +18,12 @@ header:
 
 
 intro: 
-  - excerpt: 'McGill Sea Ice is a research group in the Department of Atmospheric and Oceanic Sciences at McGill University studying the physics of ice in northern marine and freshwater environments, with a focus on dynamics, thermodynamic, wave–ice interactions, arctic climate change and ice safety in partnership with northern communities.'
+  - excerpt: 'McGill Sea Ice is a research group in the Department of Atmospheric and Oceanic Sciences at McGill University studying the physics of ice in northern marine and freshwater environments, with a focus on dynamics, thermodynamic, wave–ice interactions, arctic climate change and ice safety in partnership with northern communities. {: .notice--info}'
 
 
 feature_row:
   - image_path: ./assets/images/photo_home/Research_home.png
+
     # image_caption: "Worldview Image of Sea Ice deformation"
     # title: ""
     # actions:
@@ -30,17 +31,24 @@ feature_row:
     #     url: /research/
     # excerpt: " <p align>[Research](/research/){: .btn .btn--inverse .btn--x-large} {: .text-center}
     #   "
-    excerpt: '# [Research](/research/)'
+    excerpt:  '<p align="center">
+      <br>
+            
+      <a href="/research/" class="btn btn--inverse btn--x-large"> Research </a>
+      
+      </p>'
     # url: ./research
     # btn_label: "Research"
     # btn_class: "btn--inverse btn--x-large"
-
 
     
   - image_path: ./assets/images/photo_home/boue.JPG
     image_caption: ""
     # title: "Fieldwork"
-    excerpt: '# [Fieldwork](/fieldwork/)'
+    excerpt: '<p align="center">
+      <a href="/fieldwork/" class="btn btn--inverse btn--x-large"> Fieldwork </a>
+      
+      </p>'
     # url: ./fieldwork
     # btn_label: "Fieldwork"
     # btn_class: "btn--inverse btn--x-large"
@@ -48,16 +56,17 @@ feature_row:
   - image_path: ./assets/images/placeholder_image.png
     image_caption: 'group picture'
     # title: "People"
-    excerpt: "# [People](/people/)"
-    # url: ./people
-    # btn_label: "People"
-    # btn_class: 'btn--inverse btn--x-large'    
-
-    
+    excerpt:  '<p align="center">
+      <br>
+            
+      <a href="/people/" class="btn btn--inverse btn--x-large"> People </a>
+      
+      </p>'
 ---
 <p align='center'>
 McGill Sea Ice is a research group in the Department of Atmospheric and Oceanic Sciences at McGill University studying the physics of ice in northern marine and freshwater environments, with a focus on dynamics, thermodynamic, wave–ice interactions, arctic climate change and ice safety in partnership with northern communities.
 </p>
+
 
 
 
