@@ -82,7 +82,7 @@ Dylan:
   - title: " Dylan Lacombe Burgoyne, MSc"
     excerpt: "
     **Background**:  Bachelor's degree in physics engineering at Polytechnique Montréal <br>
-    **Research**: Sea ice movement in the Bering Sea and its affect on local communities.
+    **Research**: [Sea ice movement in the Bering Sea and its affect on local communities](/research/(thermo)dynamics/anadyr/).
     "
   - title: "   "
     excerpt: '
