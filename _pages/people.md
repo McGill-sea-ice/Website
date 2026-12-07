@@ -109,7 +109,7 @@ Damien:
     
     excerpt: '
     **Background**: BSc. in Physics and Earth System Sciences from the Universiteit van Amsterdam & Vrije Universiteit.<br>
-    **Research**: Machine Learning Methods towards Sea Ice Motion Prediction'
+    **Research**: [Machine Learning Methods towards Sea Ice Motion Prediction](../research/(thermo)dynamics/ml_for_sea_ice/)'
   - title: ' '
     excerpt: '
     **Hobbies**: Music, Skateboarding, Canoe, Camping, Food & Coffee, Climbing, Playing outside. <br>  
