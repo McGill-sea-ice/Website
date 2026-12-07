@@ -7,6 +7,4 @@ sidebar:
   nav: "research_nav"
 ---
 
-# links to damien people
-
-mlp256
+# this is going to be Damien research project
