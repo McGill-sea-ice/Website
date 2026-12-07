@@ -6,3 +6,5 @@ permalink: /research/(thermo)dynamics/ml_for_sea_ice/
 sidebar:
   nav: "research_nav"
 ---
+
+# links to damien people
