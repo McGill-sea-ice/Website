@@ -34,7 +34,7 @@ feature_row:
     excerpt:  '<p align="center">
       <br>
             
-      <a href="/research/" class="btn btn--inverse btn--x-large"> Research </a>
+      <a href="./research/" class="btn btn--inverse btn--x-large"> Research </a>
       
       </p>'
     # url: ./research
@@ -44,9 +44,9 @@ feature_row:
     
   - image_path: ./assets/images/photo_home/boue.JPG
     image_caption: ""
-    # title: "Fieldwork"
     excerpt: '<p align="center">
-      <a href="/fieldwork/" class="btn btn--inverse btn--x-large"> Fieldwork </a>
+        <br>
+      <a href="./fieldwork/" class="btn btn--inverse btn--x-large"> Fieldwork </a>
       
       </p>'
     # url: ./fieldwork
@@ -59,7 +59,7 @@ feature_row:
     excerpt:  '<p align="center">
       <br>
             
-      <a href="/people/" class="btn btn--inverse btn--x-large"> People </a>
+      <a href="./people/" class="btn btn--inverse btn--x-large"> People </a>
       
       </p>'
 ---
